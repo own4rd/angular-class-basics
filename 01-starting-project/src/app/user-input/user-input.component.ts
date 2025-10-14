@@ -9,8 +9,16 @@ import { FormsModule } from '@angular/forms';
   styleUrl: './user-input.component.css'
 })
 export class UserInputComponent {
+  enteredInitialInvestiment = '0';
+  enteredAnualInvestiment = '0';
+  enteredExpectedReturn = '5';
+  enteredDuration = '10';
 
   onSubmit() {
     console.log("SUBMITTED!")
+    console.log(this.enteredInitialInvestiment);
+    console.log(this.enteredAnualInvestiment);
+    console.log(this.enteredExpectedReturn);
+    console.log(this.enteredDuration);
   }
 }
